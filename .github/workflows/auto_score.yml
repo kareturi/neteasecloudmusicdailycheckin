@@ -2,7 +2,7 @@ name: Auto Score
 
 on:
   schedule:
-    - cron: '23 22 * * *'  # UTC 22:23，北京时间 06:23
+    - cron: '37 22 * * *'  # UTC 22:37，北京时间 06:37
   workflow_dispatch:
 
 permissions:
